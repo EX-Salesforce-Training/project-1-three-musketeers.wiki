@@ -12,7 +12,7 @@ Service Epic
 
 Sales/Partners Epic
 * Create Leads, Accounts , Contacts, and Opportunities 
-* (Partner's) 
+* Partner's 
   - Manage Account information 
-  - Track orders and see past orders 
+  - Create and Track orders and see past orders 
   - Forum for FAQ's 
