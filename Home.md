@@ -20,10 +20,10 @@ During the Fourth day we were able to push our org into the github, and proceede
 
 as a team we talked about the area's we need to improve on and what went well for the first week. One of the things we should have did better this week is go over the communities Trailhead over the weekend before class this past Monday so we would have been ready to go since we all agreed that it took up more time then expected. Also to take our time when it comes to certain area's in the project for example since Spencer rushed to send his postal project to the rest of the team. Once they got it there was still some issues and error's to be taken care of. Now we did do a good job working as a team and making sure to help out each other if we needed help in any area. Lastly we complete the presentation on time and just needed to touch it up over the weekend and talk about how we would present it.  
 
-- Stand up Meeting 12/7/20
+- Stand up Meeting 12/7/2020
 
  After this weekend and following up with the team we had a good progress with the core requirements everyone had there rough drafts and at this point we are fine toning some of the little issues we our having with our code relating to the Mail object and we also went over the presentation and practiced doing the presentation. We also discussed about the creation of new fields to make the core model data able to pursuit the best resolution, we have accomplish to create 2 points of the core model.             
 
-- Stand up Meeting 12/8/20
+- Stand up Meeting 12/8/2020
 
 We decided to talk about what we did yesterday after class with the cores requirements and what we did, Elias is looking for a way to add quick search to one of the pages he is making, Then we went over the style of the pages, how to improve the community style and design, decisions between tables, rows, styling pages and making decisions of how to make it all work together. Spencer is having problems with having an input field since it's acting like an output field but he thinks he has a way to fix it, Today we our aiming to complete our core requirements and start with the Bonus Tasks tomorrow.
