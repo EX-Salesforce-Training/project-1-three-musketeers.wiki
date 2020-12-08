@@ -23,3 +23,7 @@ as a team we talked about the area's we need to improve on and what went well fo
 - Stand up Meeting 12/7/20
 
  After this weekend and following up with the team we had a good progress with the core requirements everyone had there rough drafts and at this point we are fine toning some of the little issues we our having with our code relating to the Mail object and we also went over the presentation and practiced doing the presentation. We also discussed about the creation of new fields to make the core model data able to pursuit the best resolution, we have accomplish to create 2 points of the core model.             
+
+- Stand up Meeting 12/8/20
+
+We decided to talk about what we did yesterday after class with the cores requirements and what we did, Elias is looking for a way to add quick search to one of the pages he is making, Then we went over the style of the pages, how to improve the community style and design, decisions between tables, rows, styling pages and making decisions of how to make it all work together. Spencer is having problems with having an input field since it's acting like an output field but he thinks he has a way to fix it, Today we our aiming to complete our core requirements and start with the Bonus Tasks tomorrow.
