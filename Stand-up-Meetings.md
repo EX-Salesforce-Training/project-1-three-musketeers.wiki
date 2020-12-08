@@ -1,4 +1,4 @@
-============================================================== Week 1 ===========================================
+============================================================== Week 1 
 - Stand up Meeting 12/1/2020
 
 During the first day of conversation, we talked about communities to improve our project, we proceeded to divide the information by hours to divide work, and make it even. We also proceeded by creating a Kanban to start having everything organized, and be able to have a visual confirmation on the information. we set 36 hours total to get the project done and doing 3 hours a day minimum each member doing at least an hour a day after class or more. Spencer is going to start with one of his Core Tasks - Allow a user to enter in a tracking code and find specific shipping details. 
@@ -15,7 +15,7 @@ Yesterday we as a team took out time to also work in the presentation on communi
 
 During the Fourth day we were able to push our org into the GitHub, and proceeded to download into local computers, trailhead exercises, presentation was one of out biggest point of interest, we wanted to finish with this presentation to focus on the data model core items. Tried to make a new field on Mail from the data model but had to fix some issues since we were getting errors and problems in the first draft. For now we our going to try it in the apex console since it looks like it is working there and Elias has been working on the Find and edit the account information task. over the weekend we are planning to finish all the the core tasks and touch up the presentation for Monday.
 
-=============================================================== Week 2 ==========================================     
+=============================================================== Week 2      
 
 - Stand up Meeting 12/7/2020
 
