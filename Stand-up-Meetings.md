@@ -5,7 +5,7 @@ During the first day of conversation, we talked about communities to improve our
 
 - Stand up Meeting 12/2/2020
 
-During our second day of conversation, we decided the hours to finish, the project template that we are going to use, we also did trailhead modules to recognize and identify an community and apply it into the org. This even we will proceed to add the org into our github, and distribute among the partners of our project. Ian was having issues with his visual code to upload the org but he did complete the trailheads on communities. so now Spencer is going to upload his org into visual studio code to then put in github, during class he did the trailhead on communities as well and yesterday after class he planned how to set up the tracking number for part of his task and to update his Epic's. Elias has been practicing with communities since he did the trailheads on it as well more to test out the functions and to understand it in more detail.  
+During our second day of conversation, we decided the hours to finish, the project template that we are going to use, we also did trailhead modules to recognize and identify an community and apply it into the org. This even we will proceed to add the org into our GitHub, and distribute among the partners of our project. Ian was having issues with his visual code to upload the org but he did complete the trailheads on communities. so now Spencer is going to upload his org into visual studio code to then put in GitHub, during class he did the trailhead on communities as well and yesterday after class he planned how to set up the tracking number for part of his task and to update his Epic's. Elias has been practicing with communities since he did the trailheads on it as well more to test out the functions and to understand it in more detail.  
 
 - Stand up Meeting 12/3/2020
 
@@ -24,3 +24,7 @@ During the Fourth day we were able to push our org into the GitHub, and proceede
 - Stand up Meeting 12/8/2020
 
 We decided to talk about what we did yesterday after class with the cores requirements and what we did, Elias is looking for a way to add quick search to one of the pages he is making, Then we went over the style of the pages, how to improve the community style and design, decisions between tables, rows, styling pages and making decisions of how to make it all work together. Spencer is having problems with having an input field since it's acting like an output field but he thinks he has a way to fix it, Today we our aiming to complete our core requirements and start with the Bonus Tasks tomorrow.
+
+- Stand up Meeting 12/9/2020
+
+At this point our team's focus has being the improvement of the core items since we our aiming to be done with them today and start with the bonus contain, we have started developing some of the extra bonus parts for a enrichment of the org starting with the flow process. Also looking at trail-heads to help us see different ways we can improve on visualforce and Apex code that we have.
