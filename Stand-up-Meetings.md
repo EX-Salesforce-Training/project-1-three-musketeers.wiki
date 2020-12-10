@@ -28,3 +28,7 @@ We decided to talk about what we did yesterday after class with the cores requir
 - Stand up Meeting 12/9/2020
 
 At this point our team's focus has being the improvement of the core items since we our aiming to be done with them today and start with the bonus contain, we have started developing some of the extra bonus parts for a enrichment of the org starting with the flow process. Also looking at trail-heads to help us see different ways we can improve on visualforce and Apex code that we have.
+
+- Stand up Meeting 12/10/2020
+
+Touching up the tracking number, we fixing the display of information in the apex page visualization, went over trailheads to improve one of the methods that is needed to use... we still working on that, we were able to developed a workflow rule, and a flow, and both were fixed yesterday for full functionality, road blocks that were being presenting over the entire day but finally overcome most of them successfully. Finally  improvement of community and project stylish, follow by organization of the division of task to do. 
