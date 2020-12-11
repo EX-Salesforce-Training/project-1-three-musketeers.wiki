@@ -32,3 +32,7 @@ At this point our team's focus has being the improvement of the core items since
 - Stand up Meeting 12/10/2020
 
 Touching up the tracking number, we fixing the display of information in the apex page visualization, went over trailheads to improve one of the methods that is needed to use... we still working on that, we were able to developed a workflow rule, and a flow, and both were fixed yesterday for full functionality, road blocks that were being presenting over the entire day but finally overcome most of them successfully. Finally  improvement of community and project stylish, follow by organization of the division of task to do. 
+
+- Stand up Meeting 12/11/2020
+
+On our last day of the week we were able to improve the approval process, we were experiencing problems with security and visibility that is fixed now, we found the way to apply our pages and information to the community. Finally we starting to implementation the service & sales cloud and the process builder. we our planning to finish all the tasks today and just probably do some touch ups this weekend if we have too. 
