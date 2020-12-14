@@ -1,3 +1,7 @@
 - Retrospective Week 1(12/1/20 - 12/4/20)
 
 as a team we talked about the area's we need to improve on and what went well for the first week. One of the things we should have did better this week is go over the communities Trailhead over the weekend before class this past Monday so we would have been ready to go since we all agreed that it took up more time then expected. Also to take our time when it comes to certain area's in the project for example since Spencer rushed to send his postal project to the rest of the team. Once they got it there was still some issues and error's to be taken care of. Now we did do a good job working as a team and making sure to help out each other if we needed help in any area. Lastly we complete the presentation on time and just needed to touch it up over the weekend and talk about how we would present it.
+
+- Retrospective Week 2(12/7/20 - 12/11/20)
+
+as a team, we went over how the second week went and it was good and we felt there was better team work and everything was going smoother then the first week. If we had any issues we worked together to solve to which helped us get to the answer quicker. We finished the Core requirement and are just finishing up the bonus partsand putting the web pages together in the community.
